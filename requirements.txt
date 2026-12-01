@@ -6,7 +6,7 @@
 #
 # Prefer:  pip install -e .          (or  pip install -e ".[raw]"  for RAW)
 
-google-genai>=2.10,<3
+google-genai>=2.10,<4
 Pillow>=10.0
 ImageHash>=4.3
 numpy>=1.24
